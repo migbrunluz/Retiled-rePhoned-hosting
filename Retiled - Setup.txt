@@ -1,0 +1,34 @@
+get charles proxy and install it on your main pc
+
+go and select the help bar,then click on ssl proxying and select the 2nd part
+
+open an msn app and copy their links
+
+click on tools,then rewrite (or do ctrl alt r)
+
+click on enable rewrite,then add
+
+select type as URL
+
+add value with 
+
+yourlanguagecode.appex-rf.msn.com for news (1st rewrite)
+
+
+service.weather.microsoft.com for weather (2nd)
+
+then on the replace option add 
+
+http://127.0.0.1
+
+click on ok and close rewrite,
+
+reopen both msn news and weather
+
+(i havent used wp8.1 in a long time but since i made retiled for desktop 8.1 i think this could help yall get them back too)
+
+contact me on reddit,discord or bluesky for help (migbrunluz) migbrunluz2 (reddit only)
+
+
+
+
